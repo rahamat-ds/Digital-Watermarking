@@ -1,0 +1,55 @@
+Image,Attack,PSNR,SSIM,NCC
+Flight,No Attack,43.49,0.9926,0.9970
+Baboon,No Attack,42.48,0.9959,1.0000
+Peppers,No Attack,43.83,0.9944,0.9990
+Flight,JPEG Compression (80),32.66,0.9237,0.9850
+Baboon,JPEG Compression (80),26.55,0.8422,0.9794
+Peppers,JPEG Compression (80),30.34,0.8117,0.9560
+Flight,JPEG Compression (50),30.87,0.8964,0.9506
+Baboon,JPEG Compression (50),24.78,0.7867,0.9328
+Peppers,JPEG Compression (50),29.1,0.7729,0.8680
+Flight,JPEG 2000,43.49,0.9926,0.9977
+Baboon,JPEG 2000,42.48,0.9959,0.9990
+Peppers,JPEG 2000,43.83,0.9944,0.9990
+Flight,Gaussian Noise (sigma = 0.01),45.07,0.9905,0.9961
+Baboon,Gaussian Noise (sigma = 0.01),43.67,0.9954,0.9977
+Peppers,Gaussian Noise (sigma = 0.01),45.57,0.9940,0.9966
+Flight,Gaussian Noise (sigma = 0.3),45.07,0.9904,0.9959
+Baboon,Gaussian Noise (sigma = 0.3),43.66,0.9954,0.9978
+Peppers,Gaussian Noise (sigma = 0.3),45.57,0.9940,0.9962
+Flight,Speckle Noise (0.01),40.79,0.9585,0.9905
+Baboon,Speckle Noise (0.01),41.52,0.9895,0.9961
+Peppers,Speckle Noise (0.01),42.87,0.9837,0.9929
+Flight,SP noise (0.001),31.56,0.9438,0.6383
+Baboon,SP noise (0.001),31.79,0.9674,0.8517
+Peppers,SP noise (0.001),31.48,0.9441,0.6303
+Flight,Rotation (90 degree),,,0.9770
+Baboon,Rotation (90 degree),,,0.8541
+Peppers,Rotation (90 degree),,,0.9674
+Flight,Rotation (180 degree),,,0.9548
+Baboon,Rotation (180 degree),,,0.6725
+Peppers,Rotation (180 degree),,,0.9518
+Flight,Flipping (Vertical),,,0.9977
+Baboon,Flipping (Horizontal),,,1.0000
+Peppers,Flipping (Vertical),,,0.9990
+Flight,"Translation (+5, +5)",,,0.8532
+Baboon,"Translation (0, +10)",,,0.7701
+Peppers,"Translation (+5, 0)",,,0.6459
+Flight,"Brightness (alpha = 1.25, beta = 2)",,,0.8418
+Baboon,"Brightness (alpha = 1.25, beta = 2)",,,0.8230
+Peppers,"Brightness (alpha = 1.25, beta = 2)",,,0.7823
+Flight,Darkening,22.73,0.9824,0.7603
+Baboon,Darkening,22.73,0.9697,0.9080
+Peppers,Darkening,22.85,0.8795,0.7297
+Flight,Sharpening,22.22,0.6286,0.6399
+Baboon,Sharpening,,,0.5450
+Peppers,Sharpening,19.25,0.4578,0.4599
+Flight,Histogram Equalization,,,0.7872
+Baboon,Histogram Equalization,,,0.8170
+Peppers,Histogram Equalization,21.1,0.8464,0.7635
+Flight,Cropping (bottom 5),,,0.5811
+Baboon,Cropping (right 5),,,0.0544
+Peppers,Cropping (left5),,,0.5530
+Flight,Gausian Blur (3x3),31.33,,0.4768
+Baboon,Gausian Blur (3x3),42.39,,0.9857
+Peppers,Gausian Blur (3x3),41.92,,0.6667
