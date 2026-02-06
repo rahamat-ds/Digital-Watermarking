@@ -1,4 +1,4 @@
-# Digital Image Watermarking using LWT–HD–SVD and Arnold scrambling
+# Digital Image Watermarking System using LWT–HD–SVD and Arnold scrambling
 
 ## 📌 Overview
 This project presents a robust **digital image watermarking system** designed for copyright protection and authentication of digital images.  
